@@ -1,25 +1,17 @@
 /**
  * ===================================================================
  * Projets tiers - section ajoutée (n'altère pas main.css)
+ * Reprend la charte du template : fond blanc (#about), gris #ebebeb
+ * (.grey-section), texte #313131 / #888888, accent #FF0077.
  * ===================================================================
  */
 #projects {
-	background: #151515;
+	background: #FFFFFF;
 	padding-top: 12rem;
 	padding-bottom: 12rem;
-	color: white;
 }
 #projects .section-intro {
 	margin-bottom: 4.8rem;
-}
-#projects .section-intro h1 {
-	color: white;
-}
-#projects .section-intro h5 {
-	color: #FF0077;
-}
-#projects .section-intro p.lead {
-	color: rgba(255, 255, 255, 0.7);
 }
 
 .projects-list {
@@ -36,63 +28,93 @@
 	flex-direction: column;
 	width: 100%;
 	padding: 3.6rem 3rem 3rem;
-	background: #1f1f1f;
-	border: 1px solid rgba(255, 255, 255, 0.08);
-	border-top: 3px solid #FF0077;
-	transition: transform .3s ease, border-color .3s ease;
+	background: #FFFFFF;
+	border: 1px solid #ebebeb;
+	text-align: left;
+	-moz-transition: all 0.3s ease-in-out;
+	-o-transition: all 0.3s ease-in-out;
+	-webkit-transition: all 0.3s ease-in-out;
+	-ms-transition: all 0.3s ease-in-out;
+	transition: all 0.3s ease-in-out;
 }
 .project-card:hover {
+	border-color: #d8d8d8;
+	box-shadow: 0 1.2rem 3rem rgba(0, 0, 0, 0.06);
 	transform: translateY(-4px);
-	border-color: rgba(255, 0, 119, 0.5);
-	border-top-color: #FF0077;
 }
+
+/* pastille d'icône identique à celles de la timeline (#resume .timeline-ico) */
 .project-card .project-icon {
-	font-size: 3.6rem;
-	color: #FF0077;
-	margin-bottom: 1.8rem;
+	height: 4.8rem;
+	width: 4.8rem;
+	line-height: 4.8rem;
+	background: #313131;
+	border-radius: 50%;
+	text-align: center;
+	color: #FFFFFF;
+	margin-bottom: 2.4rem;
+	-moz-transition: background 0.3s ease-in-out;
+	-o-transition: background 0.3s ease-in-out;
+	-webkit-transition: background 0.3s ease-in-out;
+	-ms-transition: background 0.3s ease-in-out;
+	transition: background 0.3s ease-in-out;
 }
+.project-card:hover .project-icon {
+	background: #FF0077;
+}
+
+/* titre souligné comme les h4 de la timeline */
 .project-card h3 {
-	color: white;
 	margin-top: 0;
 	margin-bottom: .6rem;
 }
 .project-card .project-tagline {
 	font-family: "poppins-regular", sans-serif;
-	font-size: 1.4rem;
-	text-transform: uppercase;
-	letter-spacing: .2rem;
-	color: rgba(255, 255, 255, 0.5);
-	margin-bottom: 1.8rem;
+	font-size: 1.5rem;
+	color: #888888;
+	position: relative;
+	padding-bottom: 1.8rem;
+	margin-bottom: 2.4rem;
+}
+.project-card .project-tagline::after {
+	content: "";
+	display: block;
+	height: 3px;
+	width: 50px;
+	background: rgba(0, 0, 0, 0.2);
+	position: absolute;
+	left: 0;
+	bottom: 0;
 }
 .project-card .project-desc {
-	color: rgba(255, 255, 255, 0.7);
 	flex-grow: 1;
 }
-.project-card .project-stack {
+
+.project-card .project-tags {
 	list-style: none;
 	margin: 0 0 2.4rem;
 	padding: 0;
 }
-.project-card .project-stack li {
+.project-card .project-tags li {
 	display: inline-block;
 	margin: 0 .6rem .6rem 0;
-	padding: .2rem 1.2rem;
+	padding: 0 1.2rem;
+	font-family: "poppins-regular", sans-serif;
 	font-size: 1.3rem;
-	line-height: 2.4rem;
-	color: rgba(255, 255, 255, 0.8);
-	background: rgba(255, 255, 255, 0.06);
-	border-radius: 3px;
+	line-height: 2.8rem;
+	color: #313131;
+	background: #ebebeb;
 }
 .project-card .project-link {
 	align-self: flex-start;
 	margin: 0;
 }
-.project-card .project-soon {
-	font-size: 1.4rem;
-	font-style: italic;
-	color: rgba(255, 255, 255, 0.4);
-}
 
+@media only screen and (max-width: 1024px) {
+	.project-card {
+		padding: 3rem 2.4rem 2.4rem;
+	}
+}
 @media only screen and (max-width: 768px) {
 	#projects {
 		padding-top: 9rem;
