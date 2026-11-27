@@ -1027,12 +1027,13 @@ button::-moz-focus-inner, input::-moz-focus-inner {
 	margin-bottom: 3.6rem;
 	position: relative;
 }
-.section-intro h1 {
+.section-intro h1, .section-intro h2 {
 	font-family: "poppins-semibold", serif;
 	font-size: 3.6rem;
 	color: #313131;
 	line-height: 1.25;
 	margin-bottom: 1.2rem;
+	letter-spacing: -.1rem;
 }
 .section-intro h5 {
 	color: #FF0077;
@@ -1051,12 +1052,12 @@ button::-moz-focus-inner, input::-moz-focus-inner {
 	.section-intro {
 		max-width: 650px;
 	}
-	.section-intro h1 {
+	.section-intro h1, .section-intro h2 {
 		font-size: 3rem;
 	}
 }
 @media only screen and (max-width:600px) {
-	.section-intro h1 {
+	.section-intro h1, .section-intro h2 {
 		font-size: 2.6rem;
 	}
 	.section-intro h5 {
@@ -1065,7 +1066,7 @@ button::-moz-focus-inner, input::-moz-focus-inner {
 	}
 }
 @media only screen and (max-width:400px) {
-	.section-intro h1 {
+	.section-intro h1, .section-intro h2 {
 		font-size: 2.4rem;
 	}
 }
@@ -1438,6 +1439,11 @@ button::-moz-focus-inner, input::-moz-focus-inner {
 	position: relative;
 	padding-top: 1.5rem;
 }
+#resume .timeline-block::after {
+	content: "";
+	display: table;
+	clear: both;
+}
 #resume .timeline-ico {
 	height: 4.8rem;
 	width: 4.8rem;
@@ -1574,7 +1580,8 @@ button::-moz-focus-inner, input::-moz-focus-inner {
  * ------------------------------------------------------------------- 
  */
 footer {
-	padding-bottom: 3rem;
+	padding-top: 4.8rem;
+	padding-bottom: 3.6rem;
 	font-size: 1.4rem;
 	font-family: "poppins-regular", sans-serif;
 }
@@ -1627,6 +1634,7 @@ footer .copyright span:last-child::after {
 @media only screen and (max-width:768px) {
 	footer {
 		text-align: center;
+		padding-top: 4.2rem;
 	}
 	footer .social {
 		display: block;

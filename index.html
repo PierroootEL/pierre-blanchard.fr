@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<!--[if IE 8 ]><html class="no-js oldie ie8" lang="en"> <![endif]-->
-<!--[if IE 9 ]><html class="no-js oldie ie9" lang="en"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!--><html class="no-js" lang="en"> <!--<![endif]-->
+<!--[if IE 8 ]><html class="no-js oldie ie8" lang="fr"> <![endif]-->
+<!--[if IE 9 ]><html class="no-js oldie ie9" lang="fr"> <![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!--><html class="no-js" lang="fr"> <!--<![endif]-->
 <head>
 
    <!--- basic page needs
    ================================================== -->
    <meta charset="utf-8">
-	<title>Pierre Blanchard - Ingénieur informatique</title>
-	<meta name="description" content="Pierre Blanchard, ingénieur en Infrastructure & Stockage informatique">
+	<title>Pierre Blanchard – Ingénieur Infrastructure & Stockage</title>
+	<meta name="description" content="Pierre Blanchard, ingénieur infrastructure et stockage : NetApp ONTAP, sauvegarde et protection des données, supervision et automatisation d'infrastructures.">
 	<meta name="author" content="Pierre BLANCHARD">
 
    <!-- mobile specific metas
@@ -20,9 +20,9 @@
  	<!-- CSS
    ================================================== -->
    <link rel="stylesheet" href="css/base.css">  
-   <link rel="stylesheet" href="css/main.css">
+   <link rel="stylesheet" href="css/main.css?v=20261127">
    <link rel="stylesheet" href="css/vendor.css">
-   <link rel="stylesheet" href="css/projects.css">
+   <link rel="stylesheet" href="css/projects.css?v=20261127">
 
    <!-- script
    ================================================== -->   
@@ -39,9 +39,9 @@
 			"@type": "Person",
 			"name": "Pierre Blanchard",
 			"url": "https://www.pierre-blanchard.fr",
-			"image": "https://www.pierre-blanchard.fr/images/Pierre.png",
+			"image": "https://www.pierre-blanchard.fr/images/pierre.jpeg",
 			"jobTitle": "Ingénieur Infrastructure & Stockage",
-			"description": "Je mets à disposition mon expérience et mes compétences pour vous fournir des solutions de stockage et de protection des données pertinentes, performantes et sécurisés",
+			"description": "Je mets à disposition mon expérience et mes compétences pour vous fournir des solutions de stockage et de protection des données pertinentes, performantes et sécurisées",
 			"worksFor": {
 				"@type": "Organization",
 				"name": "PROREXEM"
@@ -110,8 +110,8 @@
    	</div>
 
    	<ul class="intro-social">        
-         <li><a href="https://github.com/pierre-blchd" target="_blank"><i class="fa fa-github"></i></a></li>
-         <li><a href="https://www.linkedin.com/in/pierre-blanchard-it/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
+         <li><a href="https://github.com/pierre-blchd" target="_blank" rel="noopener"><i class="fa fa-github"></i></a></li>
+         <li><a href="https://www.linkedin.com/in/pierre-blanchard-it/" target="_blank" rel="noopener"><i class="fa fa-linkedin"></i></a></li>
       </ul>    	
 
    </section>
@@ -124,14 +124,14 @@
    	<div class="row section-intro">
    		<div class="col-twelve">
 
-   			<h5>A propos de moi</h5>
-   			<h1>Je suis ingénieur en informatique</h1>
+   			<h5>À propos de moi</h5>
+   			<h2>Qui suis-je ?</h2>
 
    			<div class="intro-info">
 
-   				<img src="images/Pierre-square.png" alt="Profile Picture">
+   				<img src="images/pierre.jpeg" alt="Photo de Pierre">
 
-   				<p class="lead">Passionné d'informatique depuis plus de 10ans, je suis ingénieur en informatique dans le domaine du stockage, de la sauvegarde, ainsi que dans la supervision d'infrastructure.</p>
+   				<p class="lead">Je conçois, déploie et supervise des solutions de stockage et de sauvegarde, avec plus de 6 ans d'expérience en entreprise.</p>
    			</div>   			
 
    		</div>   		
@@ -142,7 +142,7 @@
    		<div class="col-six tab-full">
 
    			<h3>Profil personnel</h3>
-   			<p>Motivé, sérieux et autonome, je pense être un atout dans une équipe pour apporter du dynamisme ainsi que dans l'évolution des systèmes d'informations</p>
+   			<p>Après plusieurs années d'administration systèmes et réseaux, je me suis spécialisé dans le stockage et la protection des données.<br>J'apporte une grande importance à la disponibilité et à la sécurité de ces dernières.</p>
 
 
    		</div>
@@ -150,14 +150,12 @@
    		<div class="col-six tab-full">
 
    			<h3>Certifications</h3>
-   			<p>
-				<li>Certifié NetApp NCSIE Ontap (NS0-185)</li>
+   			<ul class="cert-list">
+				<li>Certifié NetApp NCSIE ONTAP (NS0-185)</li>
 				<li>Certifié Cisco CCNP</li>
 				<li>Certifié StormShield</li>
-				<li>Certification Veeam en cours</li>
 				<li>TOEIC 840/990</li>
-				<li>Voltaire niveau BTS</li>
-			</p>
+			</ul>
 
    		</div>
 
@@ -169,14 +167,14 @@
 				</li>
 				<li>
 					<strong>Âge :</strong>
-					<span>24 ans</span>
+					<span id="age" data-birthdate="2002-11-25">24 ans</span>
 				</li>
 				<li>
-					<strong>Permis</strong>
+					<strong>Permis :</strong>
 					<span>B & A (véhiculés)</span>
 				</li>
 				<li>
-					<strong>E-mail:</strong>
+					<strong>E-mail :</strong>
 					<span>me@pierre-blanchard.fr</span>
 				</li>
 
@@ -204,158 +202,151 @@
 	<section id="resume" class="grey-section">
 
 		<div class="row section-intro">
-   		<div class="col-twelve">
+			<div class="col-twelve">
 
-   			<h5>En résumé</h5>
-   			<h1>Mes expériences scolaires et professionnelles</h1>
+				<h5>Parcours</h5>
+				<h2>Expériences et formations</h2>
 
-   			<p class="lead">Toutes ces expériences m'ont permis de comprendre les enjeux de l'informatique dans le monde professionnel</p>
+				<p class="lead">Un parcours construit sur le terrain, aujourd'hui centré sur le stockage, la protection des données et l'automatisation.</p>
 
-   		</div>   		
-   	</div>
+			</div>
+		</div>
 
-   	<div class="row resume-timeline">
+		<div class="row resume-timeline">
 
-   		<div class="col-twelve">
-   			<div class="timeline-wrap">
-                <div class="timeline-block">
-                    <div class="timeline-ico">
-                        <i class="fa fa-wrench"></i>
-                    </div>
-                    <div class="timeline-header">
-                        <h3>Meritis - <br> Cagnes-Sur-Mer</h3>
-                        <p>Décembre 2026 - Aujourd'hui</p>
-                    </div>
-                    <div class="timeline-content">
-                        <h4>Consultant Stockage</h4>
-                        <p>Mission de consulting en clientèle sur des projets de migration ou d'extension des socles de stockage en place</p>
-                        <p>Support de N3 au sein d'infrastructures critiques (RPO/RTO 0, réplications multi-sites) </p>
-                    </div>
-                </div>
-                <div class="timeline-block">
-                    <div class="timeline-ico">
-                        <i class="fa fa-wrench"></i>
-                    </div>
-                    <div class="timeline-header">
-                        <h3>Prorexem - <br> La Talaudière</h3>
-                        <p>Octobre 2025 - Décembre 2026</p>
-                    </div>
-                    <div class="timeline-content">
-                        <h4>Ingénieur Infra & Stockage</h4>
-                        <p>Gestion de projet et déploiement de solutions de stockage performante et sécurisée.</p>
-                        <p>Conception et mise en place d'architecture de sauvegarde et de protection des données dans le cadre ISO27001 et HDS</p>
-                        <p>Intégration de solutions de monitoring et d'alerting pro-active</p>
-                        <p>Développement de programmes d'automatisations et de surveillances personnalisés</p>
-                    </div>
-   				</div>
-				<div class="timeline-block">
-					<div class="timeline-ico">
-						<i class="fa fa-wrench"></i>
+			<div class="col-twelve resume-header">
+				<h3>Expériences professionnelles</h3>
+			</div>
+
+			<div class="col-twelve">
+				<div class="timeline-wrap">
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-briefcase"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>Prorexem - <br> La Talaudière</h3>
+							<p>Septembre 2023 - Aujourd'hui</p>
+						</div>
+						<div class="timeline-content">
+							<div class="timeline-role">
+								<h4>Ingénieur Infra & Stockage</h4>
+								<p class="timeline-role-date">Septembre 2024 - Aujourd'hui (en alternance jusqu'en octobre 2025)</p>
+								<p>Gestion de projet et déploiement de solutions de stockage performantes et sécurisées.</p>
+								<p>Conception et mise en place d'architectures de sauvegarde et de protection des données dans le cadre ISO 27001 et HDS.</p>
+								<p>Intégration de solutions de monitoring et d'alerting proactif.</p>
+								<p>Développement de programmes d'automatisation et de supervision personnalisés.</p>
+							</div>
+							<div class="timeline-role">
+								<h4>Administrateur systèmes et réseaux</h4>
+								<p class="timeline-role-date">Septembre 2023 - Septembre 2024 · La Fouillouse</p>
+								<p>Support, exploitation des infrastructures et hébergement en datacenter.</p>
+							</div>
+						</div>
 					</div>
-					<div class="timeline-header">
-						<h3>Prorexem - <br> La Talaudière</h3>
-						<p>Septembre 2024 - Octobre 2025</p>
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-briefcase"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>Forezienne MFLS - <br> Épercieux-Saint-Paul</h3>
+							<p>Septembre 2020 - Août 2023</p>
+						</div>
+						<div class="timeline-content">
+							<h4>Administrateur et technicien informatique</h4>
+							<p>Support et exploitation d'un SI multi-sites : serveurs Windows & Linux, ferme Citrix, interconnexion des sites.</p>
+						</div>
 					</div>
-					<div class="timeline-content">
-						<h4>Ingénieur Infra & Stockage par alternance</h4>
-						<p>Gestion des solutions de stockage et des systèmes de sauvegardes | Implémentation de supervision pro-active</p>
-					</div>
+
 				</div>
-				<div class="timeline-block">
-					<div class="timeline-ico">
-						<i class="fa fa-briefcase"></i>
-					</div>
-					<div class="timeline-header">
-						<h3>ESGI - Lyon</h3>
-						<p>Septembre 2023 - Octobre 2025</p>
-					</div>
-					<div class="timeline-content">
-						<h4>Mastère Systèmes, Réseaux & Cloud Computing</h4>
-						<p>Mastère dans l'administration des systèmes Windows & Linux, l'administration réseaux et la sécurité informatique ainsi que dans l'hébergement et l'administration en Cloud AWS, Azure etc..</p>
-					</div>
-				</div>
-				<div class="timeline-block">
-					<div class="timeline-ico">
-						<i class="fa fa-wrench"></i>
-					</div>
-					<div class="timeline-header">
-						<h3>Prorexem - <br> La Fouillouse</h3>
-						<p>Septembre 2023 - Septembre 2024</p>
-					</div>
-					<div class="timeline-content">
-						<h4>Administrateur systèmes et réseaux par alternance</h4>
-						<p>Support informatique, administration des réseaux, administration des systèmes et hébergement en datacenter</p>
-					</div>
-				</div>
-   				<div class="timeline-block">
-	   				<div class="timeline-ico">
-	   					<i class="fa fa-briefcase"></i>
-	   				</div>
-	   				<div class="timeline-header">
-	   					<h3>IUT Jean Monnet - Campus de Roanne</h3>
-	   					<p>Octobre 2022 - Septembre 2023</p>
-	   				</div>
-	   				<div class="timeline-content">
-	   					<h4>Licence professionnelle MRIT</h4>
-	   					<p>Licence professionnelle orientée dans la conception et l'administration de réseaux informatiques et l'installation et l'administration des systèmes</p>
-	   				</div>
-	   			</div>
-	   			<div class="timeline-block">
-	   				<div class="timeline-ico">
-	   					<i class="fa fa-graduation-cap"></i>
-	   				</div>
-	   				<div class="timeline-header">
-	   					<h3>IRUP - Saint-Etienne</h3>
-	   					<p>Septembre 2020 - Juillet 2022</p>
-	   				</div>
-	   				<div class="timeline-content">
-	   					<h4>BTS Systèmes Numériques</h4>
-	   					<p>Apprentissage des réseaux informatiques et de l'administration de systèmes Windows et Linux; Développement WEB & C/C++</p>
-	   				</div>
-	   			</div>
+			</div>
 
-	   			<div class="timeline-block">
-	   				<div class="timeline-ico">
-	   					<i class="fa fa-wrench"></i>
-	   				</div>
-	   				<div class="timeline-header">
-	   					<h3>Forezienne MFLS - Epercieux-Saint-Paul</h3>
-	   					<p>Septembre 2020 - Août 2023</p>
-	   				</div>
-	   				<div class="timeline-content">
-	   					<h4>Administrateur et technicien informatique par alternance</h4>
-	   					<p>Support informatique, administration du réseau ( Mise en place de liens MPLS inter-site, installation et configuration de switchs ) & administration et installation de systèmes ( Serveur Windows & Linux, ferme Citrix )</p>
-	   				</div>
-	   			</div>
+		</div>
 
-				<div class="timeline-block">
-	   				<div class="timeline-ico">
-	   					<i class="fa fa-graduation-cap"></i>
-	   				</div>
-	   				<div class="timeline-header">
-	   					<h3>Lycée Professionnel Pierre Desgranges - Andrezieux-Bouthéon</h3>
-	   					<p>Septembre 2017 - Juillet 2020</p>
-	   				</div>
-	   				<div class="timeline-content">
-	   					<h4>Baccalauréat Professionnel Systèmes Numériques</h4>
-	   					<p>Fonctionnement général des réseaux informatiques et des systèmes</p>
-	   				</div>
-	   			</div>
-   			</div>   			
-   		</div>
-   	</div>
+		<div class="row resume-timeline">
+
+			<div class="col-twelve resume-header">
+				<h3>Formations</h3>
+			</div>
+
+			<div class="col-twelve">
+				<div class="timeline-wrap">
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-graduation-cap"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>ESGI - Lyon</h3>
+							<p>Septembre 2023 - Octobre 2025</p>
+						</div>
+						<div class="timeline-content">
+							<h4>Mastère Systèmes, Réseaux & Cloud Computing</h4>
+							<p>Sécurité des réseaux informatiques <br>Déploiement d'infrastructures virtualisées et hyperconvergée <br>Automatisations et IAAS (Ansible, Conteneurisation, Python)<br>Cloud computing (AWS, Azure, GCP)</p>
+						</div>
+					</div>
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-graduation-cap"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>IUT Jean Monnet - Campus de Roanne</h3>
+							<p>Octobre 2022 - Septembre 2023</p>
+						</div>
+						<div class="timeline-content">
+							<h4>Licence professionnelle MRIT</h4>
+							<p>Conception et mise en place d'infrastructures réseaux à grande échelle (BGP, OSPF, AS) <br>Etude des réseaux 4G/5G et des infrastructures télécoms</p>
+						</div>
+					</div>
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-graduation-cap"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>IRUP - Saint-Étienne</h3>
+							<p>Septembre 2020 - Juillet 2022</p>
+						</div>
+						<div class="timeline-content">
+							<h4>BTS Systèmes Numériques</h4>
+							<p>Administration des systèmes Windows et Linux <br>Administration réseaux <br>Développement Web & C/C++ <br>Électrocinétique</p>
+						</div>
+					</div>
+
+					<div class="timeline-block">
+						<div class="timeline-ico">
+							<i class="fa fa-graduation-cap"></i>
+						</div>
+						<div class="timeline-header">
+							<h3>Lycée Professionnel Pierre Desgranges - Andrézieux-Bouthéon</h3>
+							<p>Septembre 2017 - Juillet 2020</p>
+						</div>
+						<div class="timeline-content">
+							<h4>Baccalauréat Professionnel Systèmes Numériques</h4>
+							<p>Bases des systèmes et des réseaux informatiques</p>
+						</div>
+					</div>
+
+				</div>
+			</div>
+
+		</div>
+
 	</section>
 
 
-   <!-- projects Section (projets tiers)
+   <!-- projects Section (projets personnels)
    ================================================== -->
 	<section id="projects">
 
 		<div class="row section-intro">
    		<div class="col-twelve">
 
-   			<h5>Projets tiers</h5>
-   			<h1>Ce qui m'anime à côté</h1>
+   			<h5>Projets personnels</h5>
+   			<h2>Ce qui m'anime à côté</h2>
 
    			<p class="lead">En dehors de mes missions, je m'investis dans d'autres projets : une application pour le monde agricole, un club de vélo associatif et mes carnets de voyage.</p>
 
@@ -370,7 +361,7 @@
    				<div class="project-icon"><i class="fa fa-leaf"></i></div>
    				<h3>sfarm</h3>
    				<p class="project-tagline">Gestion d'exploitation agricole</p>
-   				<p class="project-desc">Outil de transition numérique pour les exploitations françaises, pensé comme un agrégateur : parcellaire (télépac, RPG, cadastre), cultures et rotations, registre phytosanitaire, météo, factures et assistant PAC.</p>
+   				<p class="project-desc">Outil de transition numérique pour les exploitations françaises, pensé comme un agrégateur : parcellaire (Telepac, RPG, cadastre), cultures et rotations, registre phytosanitaire, météo, factures et assistant PAC.</p>
    				<ul class="project-tags">
    					<li>Agriculture</li>
    					<li>Application web</li>
@@ -425,16 +416,16 @@
      		<div class="col-four tab-full pull-right social">
 
      			<ul class="footer-social">        
-			      <li><a href="https://www.linkedin.com/in/pierre-blanchard-it/" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-			      <li><a href="https://github.com/PierroootEL" target="_blank"><i class="fa fa-github"></i></a></li>
+			      <li><a href="https://www.linkedin.com/in/pierre-blanchard-it/" target="_blank" rel="noopener"><i class="fa fa-linkedin"></i></a></li>
+			      <li><a href="https://github.com/pierre-blchd" target="_blank" rel="noopener"><i class="fa fa-github"></i></a></li>
 			   </ul> 
 	      		
 	      </div>
 
       	<div class="col-eight tab-full">
 	      	<div class="copyright">
-		        	<span>© Copyright Kards 2026.</span> 
-		        	<span>Design by <a href="http://www.styleshout.com/">styleshout</a> and edited by <a href="https://pierre-blanchard.fr">Pierre B.</a></span>	         	
+		        	<span>© 2026 Pierre Blanchard</span> 
+		        	<span>Design by <a href="https://www.styleshout.com/" target="_blank" rel="noopener">styleshout</a> and edited by <a href="https://www.pierre-blanchard.fr/">Pierre B.</a></span>	         	
 		         </div>		                  
 	      	</div>
 
@@ -454,6 +445,16 @@
    <script src="js/jquery-2.1.3.min.js"></script>
    <script src="js/plugins.js"></script>
    <script src="js/main.js"></script>
+   <script>
+      (function () {
+         var el = document.getElementById("age");
+         var d = el && new Date(el.getAttribute("data-birthdate"));
+         if (!d || isNaN(d)) return;
+         var now = new Date(), age = now.getFullYear() - d.getFullYear();
+         if (now.getMonth() < d.getMonth() || (now.getMonth() === d.getMonth() && now.getDate() < d.getDate())) age--;
+         el.textContent = age + " ans";
+      })();
+   </script>
 
 </body>
 

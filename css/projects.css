@@ -121,3 +121,56 @@
 		padding-bottom: 9rem;
 	}
 }
+
+
+/**
+ * ===================================================================
+ * Parcours - sous-titres Expériences / Formations et postes successifs
+ * au sein d'une même entreprise (bloc Prorexem).
+ * ===================================================================
+ */
+#resume .resume-header h3 {
+	color: #FF0077;
+	font-size: 2.4rem;
+	line-height: 1.25;
+	margin-bottom: 2.1rem;
+}
+#resume .timeline-role + .timeline-role {
+	margin-top: 1.2rem;
+}
+#resume .timeline-content .timeline-role-date {
+	font-family: "poppins-regular", sans-serif;
+	font-size: 1.5rem;
+	color: #888888;
+	margin-bottom: 1.2rem;
+}
+
+@media only screen and (max-width:480px) {
+	#resume .resume-header h3 {
+		font-size: 2.2rem;
+	}
+}
+
+
+/**
+ * ===================================================================
+ * À propos - photo centrée verticalement sur le paragraphe d'intro
+ * (au-delà de 600px ; en dessous, le template empile déjà photo et texte).
+ * ===================================================================
+ */
+@media only screen and (min-width:601px) {
+	.intro-info {
+		display: flex;
+		align-items: center;
+		margin-bottom: 3rem;
+	}
+	.intro-info img {
+		float: none;
+		flex-shrink: 0;
+		margin: 0;
+	}
+	.intro-info .lead {
+		padding-left: 2.4rem;
+		margin-bottom: 0;
+	}
+}

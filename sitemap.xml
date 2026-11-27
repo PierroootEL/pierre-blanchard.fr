@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://pierre-blanchard.fr/index.html</loc>
-    <lastmod>2023-03-13</lastmod>
+    <loc>https://www.pierre-blanchard.fr/</loc>
+    <lastmod>2026-11-27T00:00:00+00:00</lastmod>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://www.pierre-blanchard.fr/downloads/CV-BLANCHARD-Pierre-FR.pdf</loc>
+    <lastmod>2026-03-10T18:01:47+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.pierre-blanchard.fr/downloads/CV-BLANCHARD-Pierre-EN.pdf</loc>
+    <lastmod>2026-03-10T18:01:52+00:00</lastmod>
+    <priority>0.80</priority>
   </url>
 </urlset>

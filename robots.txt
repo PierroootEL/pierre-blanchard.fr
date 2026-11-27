@@ -13,4 +13,4 @@ User-agent: *
 Allow: /
 Disallow: /mailing/*.php
 
-Sitemap: https://pierre-blanchard.fr/sitemap.xml
+Sitemap: https://www.pierre-blanchard.fr/sitemap.xml
